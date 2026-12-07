@@ -1,14 +1,11 @@
-import './App.css'
-import Button from '@mui/material/Button';
+// import "./App.css";
+import SearchBox from "./Searchbox";
+
 
 function App() {
-  return (
-    <> 
-    <h1>Material UI</h1>
-          <Button variant="outlined">Contained</Button>
-
-     </>
-  )
+  return( 
+  <SearchBox />
+  );
 }
 
-export default App
+export default App;
