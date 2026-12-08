@@ -1,10 +1,16 @@
 // import "./App.css";
 import SearchBox from "./Searchbox";
+import InfoBox from "./InfoBox";
 
 
 function App() {
   return( 
-  <SearchBox />
+    <div>
+      <SearchBox />
+      <InfoBox />
+      
+    </div>
+  
   );
 }
 
