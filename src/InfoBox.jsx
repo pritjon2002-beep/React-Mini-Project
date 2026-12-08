@@ -2,6 +2,7 @@ import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import CardMedia from '@mui/material/CardMedia';
 import Typography from '@mui/material/Typography';
+import "./InfoBox.css";
 
 export default function InfoBox() {
   let info = {
@@ -14,9 +15,9 @@ export default function InfoBox() {
     weather: "few clouds",
   };
   return (
-    <div className="InfoBox">
-      <h1>Weather-Info</h1>
-      <div>
+    <div><br />
+      <h1>Weather-Info</h1> 
+      <div className="card">
           <Card sx={{ maxWidth: 345 }}>
       <CardMedia
         sx={{ height: 140 }}
