@@ -49,7 +49,6 @@ export default function SearchBox() {
 
   return (
     <div className="SearchBox">
-      <h1>Search For The Weather</h1>
       <form action="" onSubmit={handleSubmit}>
         <TextField
           id="city"
