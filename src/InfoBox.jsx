@@ -4,16 +4,7 @@ import CardMedia from '@mui/material/CardMedia';
 import Typography from '@mui/material/Typography';
 import "./InfoBox.css";
 
-export default function InfoBox() {
-  let info = {
-    city: "Kathmandu",
-    feels_like: 14.02,
-    humidity: 51,
-    temp: 15.12,
-    temp_max: 15.12,
-    temp_min: 15.12,
-    weather: "few clouds",
-  };
+export default function InfoBox(info) {
   return (
     <div><br />
       <h1>Weather-Info</h1> 
