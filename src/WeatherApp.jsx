@@ -12,10 +12,14 @@ export default function WeatherApp(){
     temp_min: 15.12,
     weather: "few clouds",
     })
+
+    let updateInfo = (newInfo) => {
+        setWeatherInfo(newInfo);
+    }
     return(
         <div>
-            <SearchBox />
-            <InfoBox />
+            <SearchBox updateInfo = {updateInfo} />
+            <InfoBox  info = {weatherInfo} />
         </div>
     )
 }

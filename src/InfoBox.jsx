@@ -4,7 +4,7 @@ import CardMedia from '@mui/material/CardMedia';
 import Typography from '@mui/material/Typography';
 import "./InfoBox.css";
 
-export default function InfoBox(info) {
+export default function InfoBox({info}) {
   return (
     <div><br />
       <h1>Weather-Info</h1> 
