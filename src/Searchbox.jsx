@@ -5,13 +5,17 @@ import { useState } from "react";
 
 
 export default function SearchBox({updateInfo}) {
-  let [city, setCity] = useState("");
+  const [city, setCity] = useState("");
+  const [error, setError] = useState(false);
   const API_URL = "https://api.openweathermap.org/data/2.5/weather";
   const API_KEY = "1c7f02ddc1e9c17dc2af85fb76bf8bff";
 
   let getWeatherInfo = async (searchCity) => {
-          let response = await fetch(`${API_URL}?q=${encodeURIComponent(searchCity)}&appid=${API_KEY}&units=metric`)
-     let jsonResponse = await response.json();
+           let response = await fetch(`${API_URL}?q=${encodeURIComponent(searchCity)}&appid=${API_KEY}&units=metric`)
+          if(!response.ok){
+            throw new Error("city not found")
+          }
+           let jsonResponse = await response.json();
       console.log(jsonResponse);
 
       let result = {
@@ -33,10 +37,15 @@ export default function SearchBox({updateInfo}) {
 
   let handleSubmit = async(event) => {
     event.preventDefault();
-    console.log(city);
+    try{
+      setError(false);
+     console.log(city);
     let newInfo = await getWeatherInfo(city);
     updateInfo(newInfo);
     setCity("");
+   }catch(err){
+    setError(true)
+   }
   };
 
   return (
@@ -56,6 +65,7 @@ export default function SearchBox({updateInfo}) {
           Search
         </Button>
       </form>
+      {error && <p>NO such place available</p>}
     </div>
   );
 }
