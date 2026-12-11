@@ -45,6 +45,7 @@ export default function SearchBox({updateInfo}) {
     setCity("");
    }catch(err){
     setError(true)
+    setCity("")
    }
   };
 
