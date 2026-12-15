@@ -1,0 +1,8 @@
+.card {
+    display: flex;
+    justify-content: center;
+}
+
+div h1 {
+    text-align: center;
+}

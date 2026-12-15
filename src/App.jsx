@@ -1,10 +1,12 @@
-// import "./App.css";
-import SearchBox from "./Searchbox";
-
+import WeatherApp from "./WeatherApp";
 
 function App() {
   return( 
-  <SearchBox />
+    <div>
+      <h1>Weather App</h1>
+     <WeatherApp />      
+    </div>
+  
   );
 }
 
